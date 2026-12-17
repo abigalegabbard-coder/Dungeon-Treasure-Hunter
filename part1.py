@@ -1,8 +1,8 @@
 class Space:
-    def __init__(self, is_wall, objects):
+    def __init__(self):
         """Initalizes the instance variables"""
-        self.is_wall = is_wall
-        self.objects = objects
+        self.is_wall = False
+        self.objects = []
 
     def get_symbol():
         """Returns a symbol depending if the space is a wall or not (If not a wall, just return)"""
@@ -14,7 +14,6 @@ class Dungeon(Space):
         self.width = width
         self.height = height
         
-
     def is_valid_position(self, x, y):
         """Returns true is the coordinates are inside the grid"""
         if x > self.width or y > self.height:
