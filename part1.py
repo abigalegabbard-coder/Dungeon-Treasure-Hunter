@@ -32,7 +32,7 @@ class Dungeon(Space):
         """Returns the Space at the coordinates, None if invalid"""
         if self.is_valid_position(x, y):
             #needs to return a readable result; either a "#" or "."
-            print(self.grid[y][x])
+            print(self.grid[y][x].get_symbol())
         else:
             return None
 
@@ -71,8 +71,9 @@ def main():
 
     value1.display()
 
-    value1.get_space(0,0)
-    value1.get_space(-1,0)
+    #value1.get_space(0,0) #returns '#'
+    #value1.get_space(-1,0) #returns none
+    #value1.set_wall(0, 10) #returns False
 
 if __name__ == "__main__":
     main()
